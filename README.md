@@ -46,6 +46,12 @@ I build the systems that let small and mid-sized businesses grow without adding 
 
 This is where I publish the automation patterns, integration snippets and workflow templates I use in client engagements — the reusable pieces behind the systems described above. If one of them fits a problem you're solving, reach out and we can adapt it to your business.
 
+### Current projects
+
+| Repository | What it does |
+|---|---|
+| [ghl-woocommerce-order-alerts](https://github.com/ofisosolutions/ghl-woocommerce-order-alerts) | Sends an internal SMS through GoHighLevel the moment a WooCommerce order reaches Processing — line items, order link, duplicate protection and a dry-run mode. |
+
 ---
 
 ## Let's connect
