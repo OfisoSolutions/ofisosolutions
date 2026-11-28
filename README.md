@@ -8,20 +8,15 @@ I build the systems that let small and mid-sized businesses grow without adding 
 
 ## What I work on
 
-**AI automation**
-Practical, revenue-facing automation: lead routing, follow-up sequences, document processing and AI-assisted customer support, built on GoHighLevel and connected through APIs and webhooks.
+**AI automation** — practical, revenue-facing automation: lead routing, follow-up sequences, document processing and AI-assisted customer support, built on GoHighLevel and connected through APIs and webhooks.
 
-**CRM and pipeline architecture**
-GoHighLevel builds, migrations and reporting — the unglamorous work that makes a pipeline trustworthy enough to run a business on.
+**CRM and pipeline architecture** — GoHighLevel builds, migrations and reporting, the unglamorous work that makes a pipeline trustworthy enough to run a business on.
 
-**Digital transformation**
-Replacing spreadsheet-and-email operations with connected systems: forms, calendars, invoicing, dashboards and the automations that keep them in sync.
+**Digital transformation** — replacing spreadsheet-and-email operations with connected systems: forms, calendars, invoicing, dashboards and the automations that keep them in sync.
 
-**Events and trade-show operations**
-Automated registration, exhibitor onboarding and next-day production workflows for shows, conferences and community events.
+**Events and trade-show operations** — automated registration, exhibitor onboarding and next-day production workflows for shows, conferences and community events.
 
-**International trade connections**
-Building bridges between US businesses and markets through a coalition of consuls, trade commissioners, importers and exporters spanning 19 countries.
+**International trade connections** — building bridges between US businesses and markets through a coalition of consuls, trade commissioners, importers and exporters spanning 19 countries.
 
 ---
 
